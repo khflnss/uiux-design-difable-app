@@ -58,10 +58,10 @@ Tools: **Figma**
 
 ## 👥 Tim
 
-- **Auliya Nissa** ([@khflnss](https://github.com/adhammmaula))
-- **Adham** ([@adhammmaula](https://github.com/adhammmaula))
-- **Nava** ([@username](https://github.com/username))
-- **Akhdan** ([@username](https://github.com/username))
+- **Auliya Nissa** ([@khflnss](https://github.com/khflnss))
+- **Adham Maula** ([@adhammmaula](https://github.com/adhammmaula))
+- **Nava Amanda** ([@username](https://github.com/username))
+- **Akhdan Yavi** ([@username](https://github.com/username))
 
 ## 📂 Struktur Repository
 
