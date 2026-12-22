@@ -58,8 +58,8 @@ Tools: **Figma**
 
 ## 👥 Tim
 
-- **Auliya Nissa** ([@username](https://github.com/username))
-- **Adham** ([@username](https://github.com/username))
+- **Auliya Nissa** ([@username](https://github.com/adhammmaula))
+- **Adham** ([@username](https://github.com/adhammmaula))
 - **Nava** ([@username](https://github.com/username))
 - **Akhdan** ([@username](https://github.com/username))
 
